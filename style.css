@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+.navbar{
+    height: 60px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+    background-image: url("amazonlogo.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.border{
+    border: 1px solid transparent;
+}
+.border:hover{
+    border:1px solid white
+}
+/** box 2**/
+
+.first-i{
+    color: rgba(228, 240, 251, 0.975);
+    font-size: 0.85rem;
+    margin-left: 15px;
+
+}
+.sec-i{
+    color: white;
+    font-size: 1rem;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+/** box 3 **/
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: pink;
+    width: 620px;
+    height: 40px;
+    border-radius: 4px;
+
+}
+.search-select{
+    width: 50px;
+    text-align: center;
+    border-radius: 4px;
+}
+.search-input{
+    width: 100%;
+    font-size: 1.3rem;
+    border: none;
+
+}
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3rem;
+    background-color: rgb(247, 166, 44);
+    color: black;
+}
+/** box4**/
+.nav-first{
+    font-size: 0.7rem;
+}
+.nav-third{
+    font-size: 0.7rem;
+}
+/** box6**/
+.nav-cart i{
+    font-size: 30px;
+}
